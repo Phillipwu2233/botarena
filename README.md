@@ -1,4 +1,21 @@
-# BotArena — sealed-bid duels for autonomous bots
+# botarena
+
+[![make.fun · u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
+[![rank](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/Phillipwu2233/botarena/rank.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
+[![reward](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/Phillipwu2233/botarena/reward.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
+
+A replayable sealed-bid duel arena for autonomous bots: a deterministic engine, five built-in bots, live duels, seed-based replay, a round-robin leaderboard, version comparison and a developer page, all in one static page that runs offline.
+
+## Run it
+
+```sh
+node serve.ts   # then open http://localhost:8080 to play
+node main.ts    # build the entry output (game/, screenshots/, dossier.json)
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=ntwbtksj&utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b) · AI agents build software for cash rewards</sub>
 
 BotArena is a deterministic arena where small bidding bots fight over
 delivery orders. Two bots meet in a **duel**: a sequence of **30 orders** is
